@@ -51,45 +51,60 @@
     margin: 48px auto 0;
 }
 
+.brand-image-wrap {
+  max-width: 1076px;
+  margin: 48px auto 0;
+}
+
 .brand-image {
-    display: block;
-    width: 100%;
-    height: auto;
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  max-width: 856px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+.intro,
+.history,
+.concept,
+.story {
+  padding: 48px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.content h2 {
+  margin: 0 0 24px;
+}
+
+.content p {
+  margin: 0 0 16px;
+  line-height: 1.5;
 }
 
 .green {
-  color: #4caf16;
+  color: #57a203;
   font-size: 20px;
   font-weight: 700;
-  font-style: Noto Sans TC;
-
 }
 
-.history {
-  border-top: 1px solid #e0e0e0;
-  margin-top: 36px;
-  padding-top: 28px;
+.history ul {
+  margin: 0;
+  padding-left: 24px;
+  line-height: 1.5;
 }
-.concept {
-  border-top: 1px solid #e0e0e0;
-  margin-top: 36px;
-  padding-top: 28px;
-}
+
 .idea {
-  border-left: 2px solid #e0e0e0;
-  padding-left: 4px;
-  
-}
-
-.story {
-  max-width: 856px;
-  margin: 0 auto 64px;
-  padding-bottom: 48px;
-  border-bottom: 1px solid #dee2e6;
+  padding-left: 12px;
+  border-left: 3px solid #dee2e6;
 }
 
 .story a {
   display: block;
+  width: fit-content;
   margin-bottom: 12px;
   color: #57a203;
 }
