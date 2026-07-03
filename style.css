@@ -82,24 +82,32 @@
 }
 
 .story {
+  max-width: 856px;
+  margin: 0 auto 64px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.story a {
+  display: block;
+  margin-bottom: 12px;
+  color: #57a203;
+}
+
+.footer {
+  margin-top: 64px;
+  padding: 64px 0;
+  background-color: #f8f9fa;
+  color: #6c757d;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
   border-top: 1px solid #e0e0e0;
   margin-top: 36px;
   padding-top: 28px;
 }
 
-.story a {
-  color:#4caf16;
-  margin-bottom: 16px;
-  display: block;
-}
-
-.footer{
-  margin-top: 36px;
-  padding-top: 28px;
-  color:#6C757D;
-  text-align: center;
-  background color:Neutral/600
-  font-weight:400px;
-  font-size:14px;
+.footer p {
+  margin: 0;
 }
 
